@@ -1,0 +1,33 @@
+﻿@model Web_Buoi4.Models.TodoList
+
+<h2>THÊM MỚI CÔNG VIỆC</h2>
+<hr />
+
+@* THÊM method="post" VÀO ĐÂY *@
+<form asp-action="Create" method="post">
+
+    <div class="form-group mb-3">
+        <label class="control-label">Mã công việc</label>
+        <input asp-for="Id" class="form-control" />
+        <span asp-validation-for="Id" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label class="control-label">Tên công việc</label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group form-check mb-3">
+        <label class="form-check-label">
+            <input class="form-check-input" asp-for="IsCompleted" /> Trạng thái hoàn thành
+        </label>
+    </div>
+
+    <div class="form-group">
+        <button type="submit" class="btn btn-primary">Tạo mới</button>
+    </div>
+    <div class="mt-3">
+        <a asp-action="Index">Quay trở lại</a>
+    </div>
+</form>

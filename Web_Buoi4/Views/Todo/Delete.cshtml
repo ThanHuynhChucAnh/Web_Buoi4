@@ -1,0 +1,19 @@
+﻿@model Web_Buoi4.Models.TodoList
+
+<h2>XÓA CÔNG VIỆC</h2>
+
+<p>Bạn có chắc muốn xóa?</p>
+
+<p>@Model.Name</p>
+
+<form asp-action="Delete">
+
+    <input asp-for="Id" hidden />
+
+    <button type="submit" class="btn btn-danger">
+        Xóa
+    </button>
+
+    <a asp-action="Index">Hủy</a>
+
+</form>

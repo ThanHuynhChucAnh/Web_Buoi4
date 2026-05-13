@@ -1,0 +1,32 @@
+﻿@using Web_Buoi4.Models
+
+@{
+    ViewData["Title"] = "Demo";
+
+    var actors = new List<Actor>
+    {
+        new Actor { Name = "Phuong Anh Dao", Height = 160, Role = "Mai" },
+        new Actor { Name = "Tuan Tran", Height = 170, Role = "Duong (Sau)" },
+        new Actor { Name = "Tran Thanh", Height = 150, Role = "Ong Hoang" }
+    };
+}
+
+<ul>
+    @foreach (var actor in actors)
+    {
+        <li>
+            <strong>@actor.Name</strong> -
+            Chiều cao: @actor.Height cm -
+            Vai diễn:
+
+            @if (actor.Height >= 160)
+            {
+                <strong>@actor.Role</strong>
+            }
+            else
+            {
+                @actor.Role
+            }
+        </li>
+    }
+</ul>

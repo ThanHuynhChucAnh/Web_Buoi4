@@ -1,0 +1,15 @@
+﻿@model Web_Buoi4.Models.TodoList
+
+<h2>CHI TIẾT CÔNG VIỆC</h2>
+
+<p><strong>Mã:</strong> @Model.Id</p>
+
+<p><strong>Tên:</strong> @Model.Name</p>
+
+<p>
+    <strong>Hoàn thành:</strong>
+
+    @(Model.IsCompleted ? "Có" : "Không")
+</p>
+
+<a asp-action="Index">Quay lại</a>
